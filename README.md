@@ -135,7 +135,7 @@ A gravação é feita pelo próprio Excel (`pywin32`), preservando tabelas, fór
 ## 8. Requisitos
 
 - Windows com Microsoft Excel (em português).
-- Python 3 com `openpyxl` e `pywin32`:
+- Python com `openpyxl` e `pywin32`:
   ```powershell
   pip install openpyxl pywin32
   ```
